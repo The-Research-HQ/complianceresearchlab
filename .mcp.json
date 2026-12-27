@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "complianceresearchlab": {
+      "type": "http",
+      "url": "https://complianceresearchlab.com/mcp"
+    }
+  }
+}

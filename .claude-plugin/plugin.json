@@ -1,0 +1,13 @@
+{
+  "name": "complianceresearchlab",
+  "displayName": "Compliance Research Lab",
+  "version": "1.1.0",
+  "description": "Sourced records on compliance software from Compliance Research Lab: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for a SOC 2 checklist.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://complianceresearchlab.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://complianceresearchlab.com/privacy/"
+}
